@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang=en>
+    <head>
+        <meta charset="utf-8">
+        <title>brands</title>
+        <style>
+            *
+            {
+                padding:0;
+                margin:0;
+                font-family:sans-serif;
+            }
+            body
+            {
+                background:linear-gradient(#111, #222);
+                width:100%;
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+            }
+            .container
+            {
+                width:80%;
+                height:80%;
+                background-color:rgba(255, 255, 255, 0.1);
+                margin:auto;
+                border-radius:20px;
+                overflow:hidden;
+            }
+            body::after
+            {
+              content:'';
+              background-color:red;
+              width:100%;
+              height:100%;
+              position:absolute;
+              clip-path:circle(40% at right 70%);
+              z-index:-1;
+            }
+            nav
+            {
+                display:flex;
+                justify-content:space-between;
+            }
+            nav>a
+            {
+                color:white;
+                text-decoration: none;
+                font-size:30px;
+                letter-spacing:2px;
+                text-transform:uppercase;
+                margin:10px;
+            }
+            nav ul a
+            {
+                color:white;
+                text-decoration: none;
+                font-size:20px;
+            }
+            nav ul
+            {
+                display:flex;
+                flex-direction:row;
+                justify-content:space-around;
+                width:50%;
+                list-style-type:none; 
+            }
+            .content
+            {
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+                height:100%;
+                width:80%;
+                margin:auto auto;
+            } 
+            .text h2
+            {
+               color:white;
+               font-size:40px;
+            }
+            .text p
+            {
+               color:white;
+               line-height:20px;
+            }
+            .text
+            {
+                width:40%;
+            }
+            .img
+            {
+                width:40%;
+            }
+            .img img
+            {
+                width:400px;
+            }
+            @media (min-width:768) and (max-width:900)
+            {
+                .img, .text
+            {
+                width:80%;
+            }
+            .img img
+            {
+                width:200px;
+            }
+            .content, nav
+            {
+                flex-direction:column;
+                align-items:center;
+                justify-content:center;
+            }
+            }
+        </style>
+    </head>
+    <body>
+        <div class=container>
+            <nav>
+                <a href="#">adidas</a>
+                <ul>
+                    <li><a href="#">home</a></li>
+                    <li><a href="#">men</a></li>
+                    <li><a href="#">women</a></li>
+                    <li><a href="#">kids</a></li>
+                </ul>
+            </nav>
+            <div class=content>
+                <div class="text">
+                    <h2>adidas egypt,<br>running shoes</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Odio tempore sit voluptate iste aliquid suscipit?</p>
+                </div>
+                <div class="img">
+                    <img src="D:\HTML_learn simply\my photos\shoes.png" alt="adidas">
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

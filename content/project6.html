@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+          input:disabled
+          {
+            background-color:rgba(0, 0, 0, 0.534);
+          }
+          input:enabled
+          {
+            background-color:rgba(44, 208, 52, 0.534);
+          }
+
+        </style>
+    </head>
+    <body>
+        <h2>your favorite Fruit</h2>
+        <form novalidate>
+            <input list="F" name="fruit">
+            <datalist id="F">
+                <option value="apple">apple</option>
+                <option value="ananas">ananas</option>
+                <option value="banana">banana</option>
+                <option value="watermelon">watermelon</option>
+                <option value="strawberry">strawberry</option>
+            </datalist><!--the only difference between datalist and select_options is the datalist enable recommending words on entering its letters-->
+            <br><br>
+    
+           <button>insert</button>
+           <br><br><hr>
+
+           <h2>articles</h2>
+           <input type="text" maxlength="30" minlength="10"  required
+           placeholder="title of the article" name="title" disabled value="cooking"> <!--read only attribute equal disabled attribute in effect, the only difference is the disabled data can't be send to back_end-->
+           <br><br>
+
+           <textarea 
+            maxlength="50" minlength="10" cols="40" rows="10" required
+            placeholder="content of the article"  autofocus></textarea>
+           <br><br>
+
+           <input type="submit" value="submit">
+           <br><hr><br>
+
+           <iframe id="inline" height="200" width="400" src="https://www.wikipedia.org/" scrolling="no" frameborder="10" allowfullscreen></iframe>
+           <object id="inline" height="200" width="400" data="https://www.wikipedia.org/"></object>
+           <embed id="inline" height="200" width="400" src="https://www.wikipedia.org/">
+            <br><hr><br>
+
+            <a download="" href="D:\HTML_learn simply\my photos\programming.jpg">download image</a>
+        </form>
+    </body>
+</html>

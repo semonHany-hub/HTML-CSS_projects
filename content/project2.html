@@ -1,0 +1,220 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+           h1{  
+                color:blue; /*text color*/
+                font-size:50px;
+                border: 5px rgb(252, 2, 2) ridge;/*border-width(in px, pt, dm,...), 
+                border-color and border-style(dashed, dotted, solid, double, ridge, groove, none, hidden, inset and outset*/
+                border-radius:50px 0;/*make the corners of the borders round, rounder or roundest.
+                the first value affect the top-left corner and the opposite to it, while the second one affect the top-right corner and the opposite*/
+                width:300px;/*fit-content, max-content:thi s value put the content in one line as possible, min-content:puts each word of the content in a line and auto:the default value*/
+                margin: auto;/*make the left margin(external area outside the borders) equal the right one, so the element becomes in the center.
+                works only on the horizontal align when the dimensions of the element are determined, so it works only with block elements*/
+                height:50%; /*by default, match the content and the percent is according to the father container which is according to the text*/
+                /*the attribute max-width allow the width to be less than which set (according to the screen width) but not more, unlike the attribute min-width*/
+                /*the attribute max-height allow the height to be less than which set(according to the content) but not more, unlike the attribute min-height*/
+                text-align:center;/*this attribute's effect won't appear in inline elements as their width fit the content by default,
+                unlike the block elements whose width match the width of the browser(parent element) by default*/
+                direction:ltr;/*left to right, whereas rtl:right to left*/
+                text-transform:capitalize;/*make the first letter of each word capital disregarding the rest letters, uppercase and lowercase*/
+                letter-spacing:5px;/*word-spacing, line-height are attributes for text-spacing*/
+                text-decoration-line:line-through;/*underline, overline*/
+                text-decoration-color:yellow;
+                text-decoration-style:wavy;
+
+                /*we can also use the shorthand text-decoration*/
+                text-shadow:-4px 4px 5px red ,
+                4px -4px 5px yellow;/*Horizontal-shodow(with negative value will be to the left unlike the positive value) 
+                Vertical-shadow(with negative value will be to below unlike the positive value), blurالضبابية ,color*/
+                box-shadow:4px -4px 5px 3px blue inset,
+                -4px 4px 5px 3px rgb(100, 234, 100) inset;/*Horizontal-shodow, Vertical-shadow, spread, blurالضبابية ,color, داخل البوكس*/
+                overflow:scroll;/*take the values:"visible" which is default, 
+                "hidden" which hide the text that exit from the borders, "auto" which either scroll or not automatically*/
+            }
+            .red
+            {
+              background-color:red;
+              width:40px;
+              position:sticky;/*take the values:"static" which is default, 
+              "relative" which keep the original place of  the element as it is and moves the element according to it oppositely to the set direction,
+              "absolute" which move the element according to the screen unless the parent element has a position, "fixed", 
+              "sticky" which stick to the top of the screen in it's position and keep fixed until the end of the parent element*/
+              top:40px;
+            }
+            .green
+            {
+              background-color:green; 
+              z-index:0;/*used to move a layer above(positive value) or below(negative value) the nearby layer in the dimension z*/
+            }
+            .blue
+            {
+              background-color:blue
+            }
+            .yellow
+            {
+              background-color:yellow;
+              width:400px;
+              height:100px;
+              list-style-type:circle;/*نوع الترقيم*/
+              list-style-position:outside;/*تحدد اذا ما كان هامش الترقيم داخل حدود عناصر القائمة ام لا*/
+              /*list-style-image:url(https://cdn.pixabay.com/photo/2017/12/06/04/57/twitter-3000965_1280.png);*//*تضع الصور كأيقونات فى هامش الترقيم*/
+            }
+            .float
+            {
+              float:left; /*it's default value is none.
+               makes the block elements on one line floating out of the parent element*/
+              position:absolute;/*used to combine elements above each other*/
+            }
+            .clear
+            {
+              clear:both;/*without this attribute the float attribute of the previous element will effect on it.
+              the value "both" include both of right and left value of the float attribute*/
+            }
+
+            .parent
+            {
+              background: plum;
+              height:200px;
+              width:500px;
+              display:inline-flex;/*block(in one column), flex(in one row)*/
+              flex-flow:row wrap-reverse;/*flex-direction  flex-wrap*/
+              justify-content:space-evenly;/*set the content style in the same direction that was set to the elements.
+              space-evenly:puts equal spaces between elements, space-between, space-around,
+              flex-start:puts the elements in the start of the row, flex-end or center*/
+              align-content:stretch;/*there must be wrap to make this attribute be applied,
+              and has the value space-beween and space-around, unlike the attribute align-items*/
+              align-items:center;/*its default value is stretch*/
+              /*flex-direction:row-reverse===direction:rtl*/
+            }
+            .item1
+            {
+              margin:20px;
+              padding:30px;
+              background-color:blue;
+              align-self:stretch;
+              flex-grow:1;/*its default value is 0 معامل التمدد*/
+              flex-shrink:0.5;/*its default value is 1 معامل الانكماش*/
+              flex-basis:100px;/*in case the direction is row its value represent the width and vice versa*/
+            }
+            .item2
+            {
+              margin:20px;
+              padding:30px;
+              background-color:rgb(255, 0, 8);
+              align-self:stretch;
+              flex:1 0.5 100px;
+            }
+            .item3
+            {
+              background-color:rgb(0, 255, 34);
+              align-self:stretch;
+              flex:1 0.5 100px;
+            }
+
+            .grid-parent
+            {
+              background-color:aquamarine;
+              width:600px;
+              height:300px;
+              display:grid;
+              grid-template-columns:1fr 1fr 1fr 1fr;/*=repeat(4,1fr),set the number and width of each column*/
+              grid-template-rows:auto minmax(100px,150px);/*set the number and height of each row*/
+              /*we can use the attribute grid-template-ereas with the parent element after we set the area name to each son using the attribute grid-area or use "." to make the index empty*/
+              justify-content:space-between;/*doesn't work unless there is available width or
+               the attribute grid-template-columns has the value auto which makes the width fit content*/
+              align-content:space-around;/*doesn't work unless there is available height or
+              the attribute grid-template-rows has the value auto which makes the height fit content*/
+              column-gap:20px;
+              row-gap:30px;
+              /*we can use the shorthand gap directly*/
+            }
+            .a
+            {
+              background-color: brown;
+              grid-column:1/-1;/*set the width of the index(how many columns it takes)
+              according to the number of the border lines. this value cover the whole row*/
+            }
+            .b
+            {
+              background-color: rgb(183, 236, 8);
+              grid-row:2/4;/*set the height of the index(how many rows it takes)
+              according to the number of the border lines. this value cover the second and third index of the row*/
+            }
+            .c
+            {
+              background-color: rgb(69, 42, 165);
+              grid-row:2/4;
+            }
+            .d
+            {
+              background-color: rgb(188, 14, 130);
+              grid-row:2/4;
+            }
+            .e
+            {
+              background-color: rgb(12, 62, 226);
+              grid-row:2/4;
+            }
+            .f
+            {
+              background-color: rgb(54, 165, 42);
+              grid-column:1/-1;
+            }
+            @media screen and (max-width:600px)
+            {
+              .parent
+              {
+                flex-flow:column wrap;
+              }
+            }
+        </style><!--internal css using <style> tag in <head> tag used to format a single page-->
+        <link rel="stylesheet" href="css_training/practice.css" type="text/css"><!--link to external css which used to format the whole website-->    
+    </head>
+    <body>
+        <h1>My favourite things hhhhhhhhhhh eeeeeeeeeeeeاشيائى المفضلة</h1>
+        <h3 id="one" class="first">ordered list - my top three favorite foods</h3>
+        <ol class=yellow start="iii" reversed>
+            <li class="red float">pizza</li>
+            <li class="green float">chocolate cake</li>
+            <li class="blue float">ice cream</li>
+        </ol>
+
+        <h3 class="clear"><mark>unordered list - thing to do on a lazy sunday</mark></h3>
+        <ul>
+            <li>read a book</li>
+            <li>watch a movie</li>
+            <li>go to cinema</li>
+        </ul>
+<!--we can use nested lists into the li tag-->
+
+        <h3 style="color:red">ordered list - creating a new habit</h3><!--inline css using style attribute in the relevant element used to format a single element-->
+        <ol class="grid-parent" type="a" start="a">
+            <li class="a"><i>step1: identify your habit</i></li>
+            <li class="b"><b>step2: set a clear goal</b></li>
+            <li class="c"><u>step3: start small</u></li>
+            <li class="d">step4:create a routine</li>
+            <li class="e">step5:track your progress</li>
+            <li class="f"><mark>Enjoy!</mark></li>
+        </ol>
+
+        <h3 id="two" class="second">unordered list - Benefits of Learning HTML</h3><!--the id and class value mustn't start with a number-->
+        <ul class="parent">
+            <li class="item1">create websites</li>
+            <li class="item2">understand web development</li>
+            <li class="item3">express creativity online</li>
+        </ul>
+        <hr>
+        <h2>description list</h2>
+        <dl> <!--description list-->
+            <dt>cooking</dt> <!--description term-->
+            <dd>Lorem, ipsum dolor sit amet consectetur adipisicing.</dd>
+            <dd>Lorem ipsum dolor sit amet consectetur.</dd> <!--description description-->
+
+            <dt>python</dt>
+            <dd>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio, voluptate!</dd>
+        </dl>
+    </body>
+</html>
+<!--lists-->

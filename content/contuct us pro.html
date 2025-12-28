@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>contuct us</title>
+        <link rel="icon" href="D:\HTML_learn simply\my photos\programming.jpg" type="image/x-icon">
+        <meta name="author" content="semon hany">
+        <meta name="description" content="rfrdfrgrgrgrg">
+        <meta name="keywords" content="html,css,js,contact us,java,python"> <!--show the channel when the user enter any of these keywords into search engines-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--this tag support the phone view-->
+        <meta charset="UTF-8"> <!--this value enable both english and arabic writings-->
+        <!--<meta charset="iso-8859-1"> لا تدعم لغات عديدة ومنهم العربية-->
+        <!--<meta http-equiv="refresh" content="0 url="https://www.google.com/">-->
+        <!--وسم بيعمل ريفريش تلقائى للصفحة ويعمل عنوان اليو أر إل على التحويل لموقع أخر-->
+        <style>
+            input:focus
+            {
+              background-color:rgb(234, 255, 0);
+            }
+            input:required
+            {
+              background-color:rgb(255, 149, 0);
+            }
+            input:invalid
+            {
+              background-color:hwb(0 2% 3%);
+            }
+            input:valid
+            {
+              background-color:hwb(135 2% 3%);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Contact Us</h1>
+        <form>
+            <fieldset>
+                <legend>"Send Us A message</legend>
+                <div>
+                    <label for="N">Name:</label>
+                    <input type="text" id="N" name="Name" required placeholder="Enter your name">
+                </div>
+                <br>
+
+                <div>
+                    <label for="E">Email:</label>
+                    <input type="email" id="E" name="email" required placeholder="Enter your email">
+                </div>
+                <br>
+
+                <div>
+                    <label for="N">Your Message</label> <br>
+                    <textarea maxlength="30" minlength="10" cols="35" rows="15"
+                    autofocus placeholder="Type Your Message"></textarea>
+                </div>
+                <button>Send</button>
+                <input type="reset">
+            </fieldset>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang=en>
+    <head>
+       <meta charset=utf-8>
+       <style>
+        body
+        {
+            background-color:rgba(27, 27, 244, 0.874);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        form
+        {
+          background-color:rgba(27, 27, 232, 0.471);
+          display:flex;
+          flex-wrap: wrap;
+          justify-content:space-around;
+          width:500px;
+          align-content:space-between;
+          gap:5px;
+          padding:10px 3px;
+        }
+        input
+        {
+            background-color:blue;
+            color:white;
+            border:none;
+            outline:none;
+            flex-grow:1;
+        }
+        button
+        {
+            background-color:rgb(7, 191, 227);
+            cursor:pointer;
+            flex-grow:1;
+            border:none;
+        }
+       </style>
+    </head>
+    <body>
+        <form>
+            <input type=text placeholder="first name">
+            <input type=text placeholder="last name">
+            <input type=text placeholder="user name">
+            <input type=email placeholder=email>
+            <input type=password placeholder=password>
+            <button>send</button>
+        </form>
+    </body>
+</html>

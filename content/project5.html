@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      input:checked
+      {
+        position:absolute;
+        right:0;
+      }
+
+      label
+      {
+        background-color:brown;/*inline element: its default width is fit-content, 
+        doesn't respect change in width or height, 
+        it's margin on the right and left only and it can't break the line*/
+        display:block;/*convert the inline element into block: it's default width equal 100% of it's parent element,
+        respect change in it's width and height,
+        can break the line and it's margin is in each direction*/
+        display:inline-block;/*make the element inline with the characteristics of block elements, but this value is sensitive to the spaces between the selector elements in html file*/
+        /*display:none;/*delete the element*/
+        opacity:0.5;/*transparency*/
+        /*visibility:hidden;/*make the element existed but disappeared*/
+       
+        /*the img element is inline-block by default*/
+      }
+    </style>
+  </head>
+  <body>
+    <h1>To_Do list</h1>
+    <form>
+      <div>
+        <input for="first" type="checkbox" name="to_do1" value="Done" checked />
+        <label id="first">get breakfast</label>
+      </div>
+      <br />
+
+      <div>
+        <input for="second" type="checkbox" name="to_do2" value="Done" />
+        <label id="second">studying maths</label>
+      </div>
+      <br />
+
+      <div>
+        <input for="third" type="checkbox" name="to_do3" value="Done" />
+        <label id="third">grow plants</label>
+      </div>
+      <br />
+
+      <div>
+        <input for="forth" type="checkbox" name="to_do4" value="Done" />
+        <label id="forth">studying physics</label>
+      </div>
+      <br />
+
+      <div>
+        <input for="fifth" type="checkbox" name="to_do5" value="Done" />
+        <label id="fifth">have lunch</label>
+      </div>
+      <br />
+
+      <button>Done</button>
+
+      <br /> <br>
+      <hr />
+      <br />
+
+      <h1>Gender</h1>
+      <div>
+        <input for="Fe" type="radio" name="gen" value="female"> 
+        <label id="Fe">female</label>
+      </div>
+      <br>
+
+      <div>
+        <input for="ma" type="radio" name="gen" value="male" checked> 
+        <label id="ma">male</label>
+      </div>
+      <br>
+
+      <input type="submit" value="chosen">  <!--in case of radio button we must give the same value of attribute(name) to each input tag whereas in checkbox it doesn't matter-->
+      
+      <br><br>
+      <hr/>
+      <br>
+
+      <h1>Country</h1>
+      <label for="C">your Country</label>
+      <select id="C" name="country">
+        <optgroup label="countries">
+            <option value="Egypt">Egypt</option>
+            <option value="china">china</option>
+            <option value="japan">japan</option>
+            <option selected value="koria">koria</option>
+        </optgroup>
+      </select>
+      <br><br>
+      
+      <button>Enter</button>
+    </form>
+  </body>
+</html>

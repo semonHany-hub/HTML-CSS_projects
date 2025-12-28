@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+    <style> 
+    table,td,th
+    {
+        border:solid blue 4px;
+        /*border-collapse:collapse;*/
+        color:#ff0000; 
+        background-color: aqua;
+        font-size:50px;
+        border-spacing:3px;
+    }
+    </style>
+   
+    <body>
+        <h1><strong>Tables</strong></h1>
+        <table cellspacing="0" width="400"> <!--this attribute(cellspacing) with this value removes the space between cells' borders and table borders-->
+            <!--the values of the attributes in px by default-->
+            <caption>final degrees</caption>
+            <thead>
+                <tr>
+                    <th>material</th>
+                    <th>degree</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td valign="top">physics</td> <!--vertical align to the content-->
+                    <td>76</td>
+                </tr>
+                <tr>
+                    <td>biology</td>
+                    <td>88</td>
+                </tr>
+                <tr>
+                    <td>chemistry</td>
+                    <td>94</td>
+                </tr>
+                <tr>
+                    <td>maths</td>
+                    <td>59</td>
+                </tr>
+                <tr>
+                    <td>english</td> 
+                    <td>77</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td>total deg</td>
+                    <td colspan="2">394/500</td><!--يستخدم هذا الأتريبيوت لدمج خانة العمود الحالى بالتالى لها-->
+                </tr>
+            </tfoot>
+        </table>
+
+        <br>
+        <hr>
+        <br>
+
+        <h1>forms</h1>
+        <form autocomplete="on" method="get"><!--this value show the communication between front-end and back-end in the browser whereas the value post hide them-->
+            <div><!--stands for division قسم-->
+                <label for="tex">User_Name</label>
+                <input id="tex" required type="text" placeholder="enter your username" name="User_Name"><!--the attribute name represent the nameof the field in back-end-->
+            </div>
+            
+            <br>
+
+            <div>
+                <label for="E">Email</label>
+                <input id="E" required type="email" placeholder="enter your email" name="Email">
+            </div>
+            <br>
+
+            <div>
+                <label for="pass">password</label>
+                <input id="pass" required type="password" placeholder="enter your password" name="password">
+            </div>
+            <br>
+    
+            <div>
+                <label for="date">Birth Date</label>
+                <input id="date" required type="date" name="Birth Date">
+            </div>
+            <br>
+
+            <div>
+                <label for="time">Birth Time</label>
+                <input id="time" required type="time" name="Birth Time">
+            </div>
+            <br>
+
+            <div>
+                <label for="month">Birth Month</label>
+                <input id="month" required type="month" name="Birth Month">
+            </div>
+            <br>
+
+            <div>
+                <label for="age">age</label>
+                <input id="age" type="number" placeholder="enter your age" required name="age" min="6" max="50">
+                <!--this type support only numbers and e(euler num=2.7)-->
+            </div>
+            <br>
+
+            <div>
+                <label for="datetime-local">datetime-local</label>
+                <input id="datetime-local" required type="datetime-local" name="datetime-local" >
+            </div>
+            <br>
+
+            <div>
+                <label for="tel">phone number</label>
+                <input id="tel" type="tel" placeholder="enter your telephone" required name="phone number">
+            </div>
+            <br/>
+
+            <div>
+                enter your favorite color below
+                <br>
+                <label for="col">favorite color</label>
+                <input id="col" type="color">
+            </div>
+            <br>
+
+            <div>
+                upload your id card as pdf
+                <br>
+                <label for="I">id</label>
+                <input id="I" type="file" multiple accept="image/*"><!--will accept uploading only images but with all extentions(/*) and allow uploading multiple files-->
+            </div>
+            <br>
+
+            <div>
+                upload your secondary school certificate as pdf
+                <br>
+                <label for="cer">certification</label>
+                <input id="cer" type="file">
+            </div>
+            <br>
+
+            <div>
+                enter the URL of your project
+                <br>
+                <label for="URL">URL</label>
+                <input id="URL" type="url">
+            </div>
+            <br>
+
+            <div>
+                your ID:
+                <br>
+                <label for="hidden">hidden</label>
+                <input id="hidden" type="hidden">
+            </div>
+            <br>
+
+            <div>
+                enter the range of your percent degree in the secondary scool
+                <br>
+                <label for="deg">degree</label>
+                <input id="deg" type="range" min="0" max="100" step="1" value="50">
+            </div>
+            <br>
+
+            <input type="submit" value="Enter">
+        </form>
+        <meter value=35 min=30 max=90 high=80 low=10 ></meter>
+        <progress max="80" min="20"></progress>
+    </body>
+</html>

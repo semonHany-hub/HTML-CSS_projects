@@ -1,0 +1,146 @@
+<!DOCTYPE html><!--إصدار html5-->
+<!-- ==doctype html-->
+<html>
+  <!--tags(أوسمة)-->
+  <head>
+    <link rel="stylesheet" href="https://fonts.google.com/share?selection.family=Kalnia+Glaze:wght@100..700"><!--used to link a font type with the file-->
+    <style>
+      em
+      {
+        color:rgb(224, 63, 192);
+      }  
+      #css
+      {
+       white-space:pre-line ;/*this value keep the spaces except that between line text but still making wraping.
+       no-wrap, normal, pre-wrap:keep all spaces in the text and make wraping*/
+       word-wrap:break-word; /*by default the browser can't wrap the word so we use this attribute*/
+       font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, fantasy;/*serifبه نتوءات   sans-serif بدون نتوءات*/
+       /*we can use fallback font-family خط احتياطى in case the browser doesn't support the previous one*/
+       /*we use double quotes to make the content as one type for the browser*/
+       font-size:large;/*the default value for this attribute in texts is 16 px = 1 em =100% 
+       while in h1 is 32 px = 2 em = 200%*/
+       font-style: oblique; /*= italic*/
+       font-variant: small-caps;/*transform the lower-case letters to upper-case letters. 
+       the only difference between it and the attribute text-transform with value uppercase is that the second one maximizes the size*/
+       font-weight:bolder; /*it's default value is 400px.some of it's value doesn't work with all font-families*/
+       /*in the short hand we use style, variant, weight, size, family in this order. 
+       size and family attributes are obligatory to make other attributes work.
+       we can use line-height attribute with font-size attribute using "/" */
+       width:fit-content;/*max-content or min-content*/
+       border: 20px doted red;/*border style is obligatory to appear the borders*/
+       background-image: url("D:\HTML_learn simply\my photos\programming.jpg");
+       background-repeat:no-repeat;/*repeat-x: horizontal repetation, repeat-y: vertical repetation.
+       by default,it is repeated vertically and horizontally*/
+       background-attachment: fixed;/*stay till the end of the page during scrolling, unlike the value scroll*/
+       /*background-position: right top. the first value represent the movement along x-axis while the second represent y-axis*/
+       /*background-size: cover. this value will make the image cover the whole area of the selected element.
+       while the other value (contain) will make the image fit the element area by keeping the aspect ratio.
+       we can use perscent from the parent element or coordinates-values*/
+       /*background-origin:content-box, padding-box, border-box*/
+       /*background shorthand will have the values color, image, repeat, position,"/" size, origin respectively*/
+       background-image:linear-gradient(180deg, red , transparent );/* تدرج خطى(direction((to bottom) is the default value),
+       colors you want(if you want to end with transparent شفافية لنفس اللون type it as a last parameter and you can set the perscent of each color how you desire))*/
+       background-image:radial-gradient(circle 30px at right, red);/*we can also use the parameter ellipse بيضاوى but be careful that it has two dimensions*/
+      }
+      #css:hover
+      {
+        background-color:green;
+      }
+      #css:empty
+      {
+        background-color:blue;
+      }
+      #css:hover/*pseudoclass executed when the user hoverيحوم on the element*/
+      {
+        background-image:url(https://cdn.pixabay.com/photo/2021/06/23/18/31/twitter-6359396_1280.png);
+      }
+      #css:active/*pseudoclass executed when the user click on the element*/
+      {
+        background-image:url(https://media.istockphoto.com/id/1479759169/photo/data-science-and-big-data-technology-data-scientist-computing-analysing-and-visualizing.jpg?s=1024x1024&w=is&k=20&c=ZUxS3eihqgOiCQE-f1N7ZX494XC-Q2aGHoxjeaOrp2A=);
+      }
+      /*we can use the attribute box-sizing with value content-box to make the later determined dimensions(for padding, margin or borders) affect on the content size*/
+    </style> <!--this is descendent selector whereas the direct son selector will be body>pre>em-->
+  </head>
+
+  <body>
+    <h2>learn simply</h2>
+    <hr />
+    <!--heading 2 الاكبر من باقى العنواين التالية-->
+    <p align="center"><mark>welcome to my website all about learning programming.</mark></p>
+    <!--paragraph marked(highlighted) in yellow-->
+    <h3><u>what is programming?</u></h3>
+    <!--underlined heading = <ins></ins> which used to insert new words and putting line under them-->
+    <pre>
+      <em>
+        programming is a way to tell the computer what to do.
+        it's like giving them 
+        instructions to follow
+      </em>
+    </pre><!-- preformatting وسم يعمل على الاحتفاظ بالمسافات والسطور المتروكة بعكس تاج الباراجراف-->
+    <!--emphasized(italic(i)) paragraph-->
+    <img
+      src="../photos/paris.jpg"
+      title="programming"
+      alt="programmer"
+      width="300"
+      height="200"
+      border="10"
+    />
+    <!--image with width, height, title and alternative(in case the path is wrong, used for SEO priority and for web accessibility(eg.the readers aloud for blinds))-->
+    <!--the browser automatically select a matching dimension (width or height) to a determined one except while determining the two dimensions by the designer-->
+    <!--when we set more than one source or alternative only the first one works-->
+    <br /><!--emty-tag / self-closing-tag: hasn't a content-->
+
+    <!--nested tag has openning and closing tag-->
+    <audio controls muted loop>
+      <source src="../sounds/groovy.mp3" type="audio/mpeg" />
+      <source src="../sounds/groovy.ogg" type="audio/ogg" />
+      <source src="../sounds/groovy.wav" type="audio/wav" />
+      your browser doesn't support this audio type.
+    </audio>
+    <!--audio with controls(to show the details on browser), muted(by default at first), loop(to repeat the audio until you don't want), and multiple sources(to match multiple browsers)
+    in JS the Audio object has the methods(play(), pause())-->
+    <center><h4>why learn programming?</h4></center><!--تضع العنوان فى منتصف الصفحة-->
+    <p id="css">
+      learning programming is <del>not</del
+      ><!--deleted = <s>-->
+      important because it allows <sup>you</sup
+      ><!--superscript(أس)-->
+      to create <mark>software</mark>,<b>websites</b> and
+      <mark>apps</mark>.it's a valuable skill in today's <sub>world</sub
+      ><!--subscript(أسفل الخط)-->.
+    </p>
+    <img
+      src="../photos/programming.jpg"
+      title="technology"
+      width="300"
+    />
+    <br/>
+    <video controls loop muted autoplay width="300" poster="https://cdn.pixabay.com/photo/2017/07/31/11/31/laptop-2557468_1280.jpg" >
+      <source src="../videos/small.mp4" type="video/mp4">
+      <source src="../videos/small.webm" type="video/webm"><!--webm=webmedia-->
+      <source src="../videos/small.ogg" type="video/ogg">
+      your browser doesn't support this video type.
+      <track src="" kind="subtitles" default label="english">
+      <track src="" kind="subtitles" label="arabic"> <!--يتم وضع مسار ملف الترجة فى اتريبيوت الإس أر سى-->
+    </video><!--has the methods:load(), play() and pause()-->
+    <br/>
+    <h5>Getting started</h5>
+    <p>
+      to start learning programming, you can follow these <strong>simple</strong
+      ><!--bold(b)-->
+      <small>steps</small>:
+    </p>
+    <!-- css units: in(inch), cm(centimeter), mm(millimeter), vw(width of viewport), vh(height of viewport), em(according to the parent element), rem(em of the root(html)), px(pixel), pt(points) -->
+  </body>
+</html>
+
+<!--HTML(hyper-text markup language) isn't a programming language but structure  lang-->
+<!--we use different-size-heading for SEO(search engines optimization) as the biggest one has the highest priority to appear while searching about it and that also express the difference between i-em tags and b-strong tags-->
+<!--the first web page of a website must be named (index)-->
+<!--html file has the extention html or htm-->
+
+<!--ctrl+i refresh the web-page-->
+<!--ctrl+d select the similar word to the current selected one-->
+<!--in vs-code while the file doesn't saved a bold point will be appeared beside it's name-->
+<!--we use html entities names to invalidate the syntax -->
